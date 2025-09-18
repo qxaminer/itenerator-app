@@ -1,0 +1,37 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://qxaminer.github.io/itenerator-app/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
+
+# Allow all major search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+# Disallow access to sensitive or unnecessary files
+Disallow: /assets/js/*.map
+Disallow: /assets/css/*.map
+Disallow: /.git/
+Disallow: /node_modules/
+Disallow: /tmp/
+Disallow: *.log
+
+# Allow access to important files
+Allow: /assets/images/
+Allow: /assets/css/styles.css
+Allow: /assets/js/app.js

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Itenerator - The Present Traveler. A mindful travel app that helps travelers stay present while discovering serendipitous moments during their journey.">
+    <meta name="keywords" content="travel app, mindful travel, present moment, travel discovery, journey planning">
+    <meta name="author" content="veroFields">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://qxaminer.github.io/itenerator-app/">
+    <meta property="og:title" content="Itenerator - The Present Traveler">
+    <meta property="og:description" content="Stay present for every serendipitous moment on your journey. A mindful travel app for thoughtful explorers.">
+    <meta property="og:image" content="https://qxaminer.github.io/itenerator-app/assets/images/og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://qxaminer.github.io/itenerator-app/">
+    <meta property="twitter:title" content="Itenerator - The Present Traveler">
+    <meta property="twitter:description" content="Stay present for every serendipitous moment on your journey. A mindful travel app for thoughtful explorers.">
+    <meta property="twitter:image" content="https://qxaminer.github.io/itenerator-app/assets/images/og-image.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16x16.png">
+    
+    <!-- Web App Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <title>Itenerator - The Present Traveler</title>
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="assets/css/styles.css" as="style">
+    <link rel="preload" href="assets/js/app.js" as="script">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Navigation for demo -->
+    <nav class="navigation" role="navigation" aria-label="Demo navigation">
+        <h2 class="navigation__title">Demo Navigation</h2>
+        <ul class="navigation__list">
+            <li><button class="nav-btn" onclick="showScreen('landing')" aria-describedby="landing-desc">Landing Page</button></li>
+            <li><button class="nav-btn" onclick="showScreen('onboarding')" aria-describedby="onboarding-desc">1. Onboarding</button></li>
+            <li><button class="nav-btn" onclick="showScreen('route')" aria-describedby="route-desc">2. Route Overview</button></li>
+            <li><button class="nav-btn" onclick="showScreen('discovery')" aria-describedby="discovery-desc">3. Discovery Alert</button></li>
+            <li><button class="nav-btn" onclick="showScreen('rebalance')" aria-describedby="rebalance-desc">4. Rebalancing</button></li>
+        </ul>
+        
+        <!-- Hidden descriptions for screen readers -->
+        <div class="sr-only">
+            <div id="landing-desc">View the main landing page</div>
+            <div id="onboarding-desc">View the trip planning interface</div>
+            <div id="route-desc">View the route overview screen</div>
+            <div id="discovery-desc">View the discovery alert interface</div>
+            <div id="rebalance-desc">View the rebalancing options screen</div>
+        </div>
+    </nav>
+
+    <!-- Main Application Content -->
+    <main id="main-content" class="app-container" role="main">
+        
+        <!-- Landing Page -->
+        <section id="landing" class="screen active" role="tabpanel" aria-labelledby="landing-title">
+            <div class="landing-page">
+                <header class="hero">
+                    <h1 id="landing-title" class="hero__title">The Present Traveler</h1>
+                    <p class="hero__subtitle">Stay present for every serendipitous moment on your journey</p>
+                    <div class="hero__mockup" aria-label="Mobile app mockup placeholder">
+                        📱 App Mockup Here
+                    </div>
+                </header>
+                
+                <section class="features" aria-labelledby="features-title">
+                    <h2 id="features-title" class="sr-only">Key Features</h2>
+                    <div class="feature-grid">
+                        <article class="feature-card">
+                            <div class="feature-icon" aria-hidden="true">🔍</div>
+                            <h3 class="feature-title">Mindful Discovery</h3>
+                            <p class="feature-description">Uncover hidden gems that align with your interests without overwhelming your present moment</p>
+                        </article>
+                        
+                        <article class="feature-card">
+                            <div class="feature-icon" aria-hidden="true">⚖️</div>
+                            <h3 class="feature-title">Thoughtful Choices</h3>
+                            <p class="feature-description">Make intentional decisions about your time with clear trade-offs - stay present, not anxious</p>
+                        </article>
+                        
+                        <article class="feature-card">
+                            <div class="feature-icon" aria-hidden="true">📡</div>
+                            <h3 class="feature-title">Offline Peace</h3>
+                            <p class="feature-description">Works in remote areas so you can disconnect from everything except your journey</p>
+                        </article>
+                    </div>
+                </section>
+                
+                <section class="cta-section" aria-labelledby="cta-title">
+                    <h2 id="cta-title" class="cta-title">Ready to be more present in your travels?</h2>
+                    <p class="cta-description">Join mindful travelers creating space for life's beautiful surprises</p>
+                    <div class="btn-row">
+                        <button class="btn btn-primary" onclick="showScreen('onboarding')">Start Your Journey</button>
+                        <a href="#features" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <!-- Onboarding Screen -->
+        <section id="onboarding" class="screen" role="tabpanel" aria-labelledby="onboarding-title">
+            <header class="screen-header">
+                <h1 id="onboarding-title">Plan Your Route</h1>
+            </header>
+            
+            <div class="screen-content">
+                <form class="trip-form" role="form" aria-label="Trip planning form">
+                    <div class="input-group">
+                        <label for="start-location" class="label">Start Location</label>
+                        <input type="text" id="start-location" class="input" value="SFO - San Francisco Airport" readonly aria-describedby="start-help">
+                        <div id="start-help" class="input-help sr-only">Your starting location for the trip</div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="end-location" class="label">End Location</label>
+                        <input type="text" id="end-location" class="input" value="San Diego" readonly aria-describedby="end-help">
+                        <div id="end-help" class="input-help sr-only">Your destination for the trip</div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="travel-dates" class="label">Travel Dates</label>
+                        <input type="text" id="travel-dates" class="input" value="Sept 11-13, 2025" readonly aria-describedby="dates-help">
+                        <div id="dates-help" class="input-help sr-only">Your travel dates</div>
+                    </div>
+                    
+                    <fieldset class="input-group">
+                        <legend class="label">Your Interests</legend>
+                        <div class="tag-container" role="group" aria-label="Selected interests">
+                            <span class="tag">Tech Art</span>
+                            <span class="tag">Local Ecology</span>
+                        </div>
+                    </fieldset>
+                    
+                    <div class="slider-container">
+                        <label for="travel-style" class="label">Travel Style</label>
+                        <input type="range" id="travel-style" class="slider" min="0" max="100" value="70" 
+                               aria-describedby="slider-help" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70">
+                        <div class="slider-labels">
+                            <span>Structured</span>
+                            <span>Spontaneous</span>
+                        </div>
+                        <div id="slider-help" class="sr-only">Adjust slider between structured and spontaneous travel style</div>
+                    </div>
+                    
+                    <button type="button" class="btn btn-primary" onclick="showScreen('route')">Generate Route</button>
+                </form>
+            </div>
+            
+            <nav class="bottom-nav" role="tablist" aria-label="App navigation">
+                <button class="nav-item active" role="tab" aria-selected="true">Setup</button>
+                <button class="nav-item" role="tab" aria-selected="false">Route</button>
+                <button class="nav-item" role="tab" aria-selected="false">Discover</button>
+                <button class="nav-item" role="tab" aria-selected="false">Profile</button>
+            </nav>
+        </section>
+
+        <!-- Route Overview Screen -->
+        <section id="route" class="screen" role="tabpanel" aria-labelledby="route-title">
+            <header class="screen-header">
+                <h1 id="route-title">SFO → San Diego • Sept 11-13</h1>
+            </header>
+            
+            <div class="screen-content">
+                <div class="map-placeholder" role="img" aria-label="Interactive map showing route from SFO to San Diego with planned stops and discovery zones">
+                    🗺️ Interactive Map View<br>
+                    Blue route line with pins for planned stops<br>
+                    Lighter pins for potential discovery zones
+                </div>
+                
+                <section class="itinerary" aria-labelledby="itinerary-title">
+                    <h2 id="itinerary-title" class="sr-only">Trip Itinerary</h2>
+                    
+                    <article class="day-card">
+                        <h3 class="day-title">Today: Golden Gate → Santa Cruz</h3>
+                        <p class="day-highlights" style="color: #059669;">🌿 2 ecology spots available</p>
+                    </article>
+                    
+                    <article class="day-card">
+                        <h3 class="day-title">Tomorrow: Monterey → SLO</h3>
+                        <p class="day-highlights" style="color: #7c3aed;">🎨 1 tech art exhibit nearby</p>
+                    </article>
+                    
+                    <article class="day-card">
+                        <h3 class="day-title">Day 3: SLO → San Diego</h3>
+                        <p class="day-highlights" style="color: #6b7280;">📍 Coastline discoveries</p>
+                    </article>
+                </section>
+                
+                <button class="btn btn-primary" onclick="showScreen('discovery')">Start Journey</button>
+            </div>
+            
+            <nav class="bottom-nav" role="tablist" aria-label="App navigation">
+                <button class="nav-item" role="tab" aria-selected="false">Setup</button>
+                <button class="nav-item active" role="tab" aria-selected="true">Route</button>
+                <button class="nav-item" role="tab" aria-selected="false">Discover</button>
+                <button class="nav-item" role="tab" aria-selected="false">Profile</button>
+            </nav>
+        </section>
+
+        <!-- Discovery Alert Screen -->
+        <section id="discovery" class="screen" role="tabpanel" aria-labelledby="discovery-title">
+            <header class="screen-header">
+                <h1 id="discovery-title">Discovery Mode</h1>
+            </header>
+            
+            <div class="screen-content">
+                <div class="location-banner" role="banner">
+                    <h2 class="location-title">📍 Local Fishing Spot, Santa Cruz</h2>
+                    <p class="time-stopped">You've stopped for 8 minutes</p>
+                </div>
+                
+                <section class="options-container" aria-labelledby="options-title">
+                    <h3 id="options-title" class="sr-only">Time Options</h3>
+                    
+                    <button class="option-card option-green" onclick="handleTimeChoice('quick')">
+                        <div class="option-title">
+                            🟢 Quick look (15 min)
+                        </div>
+                        <div class="option-description">All plans stay on track</div>
+                    </button>
+                    
+                    <button class="option-card option-yellow" onclick="handleTimeChoice('short')">
+                        <div class="option-title">
+                            🟡 Short visit (45 min)
+                            <span class="timer" aria-live="polite">12 min until window closes</span>
+                        </div>
+                        <div class="option-description">Skip lunch stop, make sunset</div>
+                    </button>
+                    
+                    <button class="option-card option-red" onclick="handleTimeChoice('full')">
+                        <div class="option-title">
+                            🔴 Full experience (2+ hours)
+                        </div>
+                        <div class="option-description">Choose what to adjust next ➤</div>
+                    </button>
+                </section>
+                
+                <div class="action-buttons">
+                    <button class="btn btn-primary" onclick="showScreen('rebalance')">See Options</button>
+                    <button class="btn btn-secondary" onclick="stayPresent()">Stay Present</button>
+                </div>
+            </div>
+            
+            <nav class="bottom-nav" role="tablist" aria-label="App navigation">
+                <button class="nav-item" role="tab" aria-selected="false">Setup</button>
+                <button class="nav-item" role="tab" aria-selected="false">Route</button>
+                <button class="nav-item active" role="tab" aria-selected="true">Discover</button>
+                <button class="nav-item" role="tab" aria-selected="false">Profile</button>
+            </nav>
+        </section>
+
+        <!-- Rebalancing Screen -->
+        <section id="rebalance" class="screen" role="tabpanel" aria-labelledby="rebalance-title">
+            <header class="screen-header">
+                <h1 id="rebalance-title">To stay 2 hours, what would you rather...</h1>
+            </header>
+            
+            <div class="screen-content">
+                <section class="choices-container" aria-labelledby="choices-title">
+                    <h2 id="choices-title" class="sr-only">Rebalancing Choices</h2>
+                    
+                    <button class="choice-card" onclick="selectChoice(this)" role="option" aria-describedby="choice-a-desc">
+                        <h3 class="choice-title">🌅 Option A: "Keep Monterey sunset"</h3>
+                        <div id="choice-a-desc" class="choice-details">
+                            ➤ Skip: Santa Cruz boardwalk<br>
+                            ➤ Tomorrow starts: same time
+                        </div>
+                    </button>
+                    
+                    <button class="choice-card" onclick="selectChoice(this)" role="option" aria-describedby="choice-b-desc">
+                        <h3 class="choice-title">🎢 Option B: "Keep Santa Cruz boardwalk"</h3>
+                        <div id="choice-b-desc" class="choice-details">
+                            ➤ Skip: Monterey sunset<br>
+                            ➤ Adds: Tomorrow morning tide pools
+                        </div>
+                    </button>
+                    
+                    <button class="choice-card" onclick="selectChoice(this)" role="option" aria-describedby="choice-c-desc">
+                        <h3 class="choice-title">⚡ Option C: "Keep both, but shorter visits"</h3>
+                        <div id="choice-c-desc" class="choice-details">
+                            ➤ Monterey: 1hr instead of 2hr<br>
+                            ➤ Santa Cruz: 30min instead of 1hr<br>
+                            ➤ Drive: +1hr total tomorrow
+                        </div>
+                    </button>
+                </section>
+                
+                <p class="alternative-text">Or go back and choose shorter stay</p>
+                
+                <div class="action-buttons">
+                    <button class="btn btn-primary" id="confirmChoice" disabled aria-describedby="confirm-help">Confirm Choice</button>
+                    <button class="btn btn-secondary" onclick="showScreen('discovery')">Go Back</button>
+                </div>
+                <div id="confirm-help" class="sr-only">Select an option above to enable confirmation</div>
+            </div>
+            
+            <nav class="bottom-nav" role="tablist" aria-label="App navigation">
+                <button class="nav-item" role="tab" aria-selected="false">Setup</button>
+                <button class="nav-item" role="tab" aria-selected="false">Route</button>
+                <button class="nav-item active" role="tab" aria-selected="true">Discover</button>
+                <button class="nav-item" role="tab" aria-selected="false">Profile</button>
+            </nav>
+        </section>
+    </main>
+
+    <!-- Loading indicator for better UX -->
+    <div id="loading" class="loading-overlay" aria-hidden="true">
+        <div class="loading-spinner" role="status" aria-label="Loading"></div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
+
